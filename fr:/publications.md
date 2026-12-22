@@ -32,9 +32,19 @@ permalink: /fr/publications/
 ## Articles évalués par les pairs
 
 <div class="pub-list">
-
-  <!-- Publication 1 -->
     <section class="pub-card">
+    <img src="/assets/img/code4lib.png" alt="Anthology of Computers and the Humanities, 2026.">
+    <div class="pub-body">
+      <h2>A Static Infrastructure for Manuscript Research: Building the Unknown Hands Platform with Minimal Computing.</h2>
+      <h3><i>Code4Lib Journal 62</i> 2026.</h3>
+      <p class="pub-abstract">Unknown Hands is a digital research platform documenting female scribes active in premodern Christian Europe. Its dataset currently includes more than 1,300 scribes and connects scholarly metadata with manuscript images and handwritten text recognition transcriptions. This article presents an architecture that separates data curation in the relational research environment Heurist from public dissemination through a static Jekyll website hosted on GitHub Pages. Periodic JSON exports and computational preprocessing support client-side search, statistical summaries, geographic and network visualizations, manuscript structure analysis, and an automated catalogue of scribal hands. International Image Interoperability Framework manifests and Web Annotation connect manuscript images with transcriptions and enable movement between corpus-level analysis and individual folios. The approach reduces hosting costs and infrastructure requirements while allowing the publication to be archived and redeployed as static files. Limitations include browser performance as the transcription corpus grows, version management across platforms, and feature maintenance when the data model changes. The project illustrates both the potential of minimal computing for complex scholarly publication and the circumstances in which a hybrid architecture may become necessary.</p>
+      <p class="pub-links">
+        <a class="btn btn-primary" href="https://journal.code4lib.org/articles/18693s" target="_blank" rel="noopener">Read →</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="pub-card">
     <img src="/assets/img/ACH2026.png" alt="Anthology of Computers and the Humanities, 2026.">
     <div class="pub-body">
       <h2>Unknown Hands : acquérir, structurer et interroger les données de la production scribale féminine pré-moderne</h2>
@@ -107,20 +117,6 @@ permalink: /fr/publications/
 
 <br>
 
-
-## Travaux à paraître
-
-### Articles
-
-- Guéville, Estelle. “A Static Infrastructure for Manuscript Research: Building the Unknown Hands Platform with Minimal Computing.” *Code4Lib Journal* 62. À paraître en 2026.
-- Meinecke, Christofer, Estelle Guéville et David Joseph Wrisley. “Understanding the Annotation Gap: Reflections on Labeling Decoration in Legacy Iconographic Databases.” *TECA*. À paraître en 2027.
-- Guéville, Estelle et David Joseph Wrisley. “Automated Transcription of Manuscripts: New Horizons for the Fragment and the Digital.” Volume de *Bristol Medieval Studies* consacré aux fragments, dirigé par Marianne Ailes et Kathleen Kennedy, Boydell and Brewer. À paraître en 2028.
-
-### Chapitres d’ouvrage
-
-- Guéville, Estelle. “La paléographie à l’ère du numérique.” *L’Atelier du médiéviste*, sous la direction de Charlotte Denoël, Amandine Postec et Donatella Nebbiai, Brepols. À paraître en 2027.
-- Guéville, Estelle. “La matérialité du livre manuscrit féminin en Europe (800–1600) : une approche quantitative.” *Histoire et civilisation du livre*, sous la direction d’Émilie Cottereau-Gabillet, Catherine Rideau-Kikuchi et Octave Julien. À paraître en 2028.
-
 ## Articles avec évaluation éditoriale
 
 <div class="pub-list">
@@ -153,3 +149,17 @@ permalink: /fr/publications/
 </div>
 
 <br>
+
+
+
+## Travaux à paraître
+
+### Articles
+
+- Meinecke, Christofer, Estelle Guéville et David Joseph Wrisley. “Understanding the Annotation Gap: Reflections on Labeling Decoration in Legacy Iconographic Databases.” *TECA*. À paraître en 2027.
+- Guéville, Estelle et David Joseph Wrisley. “Automated Transcription of Manuscripts: New Horizons for the Fragment and the Digital.” Volume de *Bristol Medieval Studies* consacré aux fragments, dirigé par Marianne Ailes et Kathleen Kennedy, Boydell and Brewer. À paraître en 2028.
+
+### Chapitres d’ouvrage
+
+- Guéville, Estelle. “La paléographie à l’ère du numérique.” *L’Atelier du médiéviste*, sous la direction de Charlotte Denoël, Amandine Postec et Donatella Nebbiai, Brepols. À paraître en 2027.
+- Guéville, Estelle. “La matérialité du livre manuscrit féminin en Europe (800–1600) : une approche quantitative.” *Histoire et civilisation du livre*, sous la direction d’Émilie Cottereau-Gabillet, Catherine Rideau-Kikuchi et Octave Julien. À paraître en 2028.
