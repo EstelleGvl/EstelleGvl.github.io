@@ -1028,7 +1028,7 @@ pre {
   overflow: hidden;
   background: #fff;
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 38fr) minmax(0, 62fr);
   align-items: start;
   min-height: 260px;
 }
@@ -1067,7 +1067,7 @@ pre {
 .btn-primary { background: #111; color: #fff; border-color: #111; }
 
 /* Mobile: stack image above text */
-@media (max-width: 600px) {
+@media (max-width: 800px) {
   .pub-card { grid-template-columns: 1fr; }
   .pub-card > img {
     width: auto;
